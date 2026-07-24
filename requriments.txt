@@ -1,0 +1,8 @@
+pandas
+seaborn
+scikit-learn
+pickle
+joblib
+streamlit 
+FastAPI
+pydantic
