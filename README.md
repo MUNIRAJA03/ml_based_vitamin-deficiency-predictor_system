@@ -320,7 +320,7 @@ After comparing all experiments, the Decision Tree model trained without SMOTE w
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Vitamin-Deficiency-Prediction.git
+git clone https://github.com/munirajabommisetty-cmyk/Vitamin-Deficiency-Prediction.git
 ```
 
 Move into the project directory
